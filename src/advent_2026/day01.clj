@@ -4,9 +4,9 @@
   (apply *
          (map first
               (taker 3
-                         (sort-by second
-                                  (frequencies
-                                   (map Integer/parseInt (clojure.string/split-lines input))))))))
+                     (sort-by second
+                              (frequencies
+                               (map Integer/parseInt (clojure.string/split-lines input))))))))
 
 (defn solve1 [input] (solve take-last (slurp input)))
 

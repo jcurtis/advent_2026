@@ -5,5 +5,5 @@
   :target-path "target/%s"
   :profiles {:uberjar {:aot :all
                        :jvm-opts ["-Dclojure.compiler.direct-linking=true"]}}
-  :plugins [[dev.weavejester/lein-cljfmt "0.16.6"]]
-  )
+  :plugins [[dev.weavejester/lein-cljfmt "0.16.6"]
+            [cider/cider-nrepl "0.62.2"]])
