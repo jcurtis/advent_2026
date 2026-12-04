@@ -63,3 +63,31 @@
 
 (solve1 (slurp "input/day02.txt"))
 
+(defn max-dist [pos program]
+  (apply max-key #(dist pos %) program))
+
+(defn remove-one [x coll]
+  (let [[before after] (split-with #(not= x %) coll)]
+    (concat before (rest after))))
+
+(defn calc2
+  [pos program]
+  (if (empty? program)
+    0
+    (let [best (max-dist pos program)]
+      (+
+       (dist pos best)
+       (calc2
+        best
+        (remove-one best program))))))
+
+(defn solve2 [input] (calc2 \r input))
+
+(solve2 "rybryb")
+
+(= (solve2 "rybryb") 32)
+(= (solve2 "vrvbvg") 33)
+(= (solve2 "groovyyoyo") 55)
+(= (solve2 "roygbvroygbvroygbv") 103)
+
+(solve2 (slurp "input/day02.txt"))
