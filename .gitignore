@@ -1,16 +1,10 @@
-/target
-/classes
-/checkouts
-profiles.clj
-pom.xml
-pom.xml.asc
-*.jar
-*.class
-/.lein-*
-/.nrepl-port
-/.prepl-port
-.hgignore
-.hg/
-/input
-.clj-kondo/
+# Your AoC session token
+auth.edn
+# AoC asks that puzzle inputs not be shared publicly
+input/
+# Tooling caches
+.cpcache/
+.nrepl-port
 .lsp/
+.clj-kondo/
+

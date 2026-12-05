@@ -1,0 +1,5 @@
+{:paths ["src"]
+ :deps {io.github.jjcomer/aoc-clj-elf {:mvn/version "0.4.0"}}
+ :tasks {aoc {:doc "Advent of Code helper. Try: bb aoc help"
+               :requires ([aoc-clj-elf.core :as aoc])
+               :task (apply aoc/-main *command-line-args*)}}}
