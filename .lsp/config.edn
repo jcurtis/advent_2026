@@ -1,0 +1,3 @@
+{:linters {:clojure-lsp/unused-public-var {:exclude-regex #{"y2026\\..*/generator"
+                                                            "y2026\\..*/solve-part-1"
+                                                            "y2026\\..*/solve-part-2"}}}}

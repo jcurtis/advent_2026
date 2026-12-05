@@ -5,6 +5,6 @@ input/
 # Tooling caches
 .cpcache/
 .nrepl-port
-.lsp/
+.lsp/.cache/
 .clj-kondo/
 
